@@ -4,7 +4,7 @@
 
 13 years in production across **PHP/Laravel → Node.js → Java (Spring Boot, Quarkus)**, with the last 6 spent leading teams.
 
-- 🛒 **Now:** Senior Software Developer at **Boutiqaat**, working across ~30 Java microservices. Currently building the Delivery SLA service in the Order Management System (Quarkus · Kafka · MongoDB).
+- 🛒 **Now:** Senior Software Engineer at **Boutiqaat**, working across ~30 Java microservices. Currently building the Delivery SLA service in the Order Management System (Quarkus · Kafka · MongoDB).
 - ✍️ **Writing:** a series on moving between backend stacks (Laravel → Spring Boot) and real e-commerce problems, on [LinkedIn](https://www.linkedin.com/in/ahmed-hifny/).
 - 🎯 **Interested in:** Software Architect and Tech Lead roles in e-commerce and marketplaces.
 
